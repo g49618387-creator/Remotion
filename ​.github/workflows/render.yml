@@ -1,0 +1,6 @@
+      - name: Prepare public assets
+        run: |
+          mkdir -p public
+          [ -f "narrator.jpg" ] && cp "narrator.jpg" public/narrator.jpg
+          [ -f "victoria.png" ] && cp "victoria.png" public/victoria.png
+          [ -f "victoria_vance_subtitles.srt" ] && cp "victoria_vance_subtitles.srt" public/subtitles.srt
